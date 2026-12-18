@@ -1,0 +1,8 @@
+name: EManager
+version: '${version}'
+
+main: net.skylightmc.eManager.EManager
+api-version: '26.4.1'
+load: POSTWORLD
+
+authors: [ UnfoundAgent ]

@@ -1,0 +1,16 @@
+# Gradle build og cache
+build/
+.gradle/
+out/
+
+# IntelliJ (behold evt. kun run-konfigurationer, hvis du vil)
+.idea/
+*.iml
+
+# OS-filer
+.DS_Store
+Thumbs.db
+
+# Hemmelige nøgler / lokale env-filer
+.env
+*.local
