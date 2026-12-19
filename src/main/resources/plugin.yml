@@ -6,3 +6,17 @@ api-version: '26.4.1'
 load: POSTWORLD
 
 authors: [ UnfoundAgent ]
+
+commands:
+  freeze:
+    description: Brings up the freeze menu for players.
+    usage: /freeze
+    default: op
+
+permissions:
+  emanager.freeze.bypass:
+    description: Allows players to bypass the freeze menu.
+    default: op
+  emanager.freeze.admin:
+    description: Allows players to access the freeze menu.
+    default: op

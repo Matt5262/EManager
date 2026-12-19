@@ -2,6 +2,7 @@
 build/
 .gradle/
 out/
+run/
 
 # IntelliJ (behold evt. kun run-konfigurationer, hvis du vil)
 .idea/
