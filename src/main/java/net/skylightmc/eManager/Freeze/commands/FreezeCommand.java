@@ -1,7 +1,7 @@
-package net.skylightmc.eManager.Freeze.Commands;
+package net.skylightmc.eManager.Freeze.commands;
 
-import net.skylightmc.eManager.Freeze.Managers.FreezeManager;
-import net.skylightmc.eManager.Freeze.Other.FreezeMenu;
+import net.skylightmc.eManager.Freeze.managers.FreezeManager;
+import net.skylightmc.eManager.Freeze.other.FreezeMenu;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;

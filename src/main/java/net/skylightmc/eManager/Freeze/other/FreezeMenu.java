@@ -1,6 +1,6 @@
-package net.skylightmc.eManager.Freeze.Other;
+package net.skylightmc.eManager.Freeze.other;
 
-import net.skylightmc.eManager.Freeze.Managers.FreezeManager;
+import net.skylightmc.eManager.Freeze.managers.FreezeManager;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 

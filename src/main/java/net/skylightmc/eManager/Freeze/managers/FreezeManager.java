@@ -1,4 +1,4 @@
-package net.skylightmc.eManager.Freeze.Managers;
+package net.skylightmc.eManager.Freeze.managers;
 
 import org.bukkit.entity.Player;
 

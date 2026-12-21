@@ -1,8 +1,8 @@
 package net.skylightmc.eManager;
 
-import net.skylightmc.eManager.Freeze.Commands.FreezeCommand;
-import net.skylightmc.eManager.Freeze.Listeners.FreezeListener;
-import net.skylightmc.eManager.Freeze.Managers.FreezeManager;
+import net.skylightmc.eManager.Freeze.commands.FreezeCommand;
+import net.skylightmc.eManager.Freeze.listeners.FreezeListener;
+import net.skylightmc.eManager.Freeze.managers.FreezeManager;
 import org.bukkit.plugin.java.JavaPlugin;
 
 // Main class that runs the plugin, registers stuff and so on...

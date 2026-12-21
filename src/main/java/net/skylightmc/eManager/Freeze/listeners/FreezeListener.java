@@ -1,6 +1,6 @@
-package net.skylightmc.eManager.Freeze.Listeners;
+package net.skylightmc.eManager.Freeze.listeners;
 
-import net.skylightmc.eManager.Freeze.Managers.FreezeManager;
+import net.skylightmc.eManager.Freeze.managers.FreezeManager;
 import org.bukkit.Location;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
