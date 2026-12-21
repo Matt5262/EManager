@@ -13,6 +13,8 @@ public class FreezeManager {
     private final Set<UUID> frozenPlayers = new HashSet<>();
     private final Set<UUID> exceptionPlayers = new HashSet<>();
 
+    public boolean everyoneFrozen;
+
     public static final String BYPASS_PERMISSION = "emanager.freeze.bypass";
 
     public boolean isNoExceptions() {
@@ -56,4 +58,11 @@ public class FreezeManager {
         return frozenPlayers.contains(uuid);
     }
 
+    public boolean isEveryoneFrozen() {
+        return everyoneFrozen;
+    }
+
+    public void setEveryoneFrozen(boolean everyoneFrozen) {
+        this.everyoneFrozen = everyoneFrozen;
+    }
 }

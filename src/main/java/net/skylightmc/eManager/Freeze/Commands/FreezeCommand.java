@@ -46,6 +46,7 @@ public class FreezeCommand implements CommandExecutor {
                     for (Player p : player.getServer().getOnlinePlayers()) {
                         manager.setFrozen(p, freeze);
                     }
+                    manager.setEveryoneFrozen(freeze);
                     if (args.length == 3 && args[2].equalsIgnoreCase("-m")) {
                         FreezeMenu.send(player, manager);
                     }
@@ -73,6 +74,10 @@ public class FreezeCommand implements CommandExecutor {
         if (target == null) {
             player.sendRichMessage("<red>Player not found!</red>");
             return;
+        }
+        if (manager.isEveryoneFrozen() && manager.isFrozen(player)) {
+            manager.setEveryoneFrozen(false);
+            player.sendRichMessage("<red>No one is frozen!</red>");
         }
         manager.setFrozen(target, Boolean.parseBoolean(args[2]));
         if (reopenMenu) {

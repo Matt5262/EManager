@@ -17,7 +17,7 @@ public class FreezeMenu {
 
     public static void send(Player player, FreezeManager manager) {
         TextComponent.Builder builder = Component.text()
-                .append(Component.text("- Freeze Players -", NamedTextColor.BLUE, TextDecoration.BOLD))
+                .append(Component.text("- Freeze Players -", NamedTextColor.DARK_AQUA, TextDecoration.BOLD))
                 .append(Component.newline());
 
         Component everyoneTrueBtn = Component.text("true")
@@ -68,7 +68,7 @@ public class FreezeMenu {
                     .append(falseBtn)
                     .append(Component.newline());
         }
-        builder.append(Component.text("- End of list -", NamedTextColor.BLUE, TextDecoration.BOLD));
+        builder.append(Component.text("- End of list -", NamedTextColor.AQUA, TextDecoration.BOLD));
 
         player.sendMessage(builder.build());
     }

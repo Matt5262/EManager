@@ -13,17 +13,12 @@ public final class EManager extends JavaPlugin {
 
     @Override
     public void onEnable() {
+
+        // Freeze
         this.manager = new FreezeManager();
-
-        // Register commands
         getCommand("freeze").setExecutor(new FreezeCommand(manager));
-
-        // Register events
         getServer().getPluginManager().registerEvents(new FreezeListener(manager), this);
-    }
 
-    @Override
-    public void onDisable() {
-        // Plugin shutdown logic
+
     }
 }
