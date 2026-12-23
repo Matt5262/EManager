@@ -9,9 +9,7 @@ import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.event.player.PlayerMoveEvent;
 
 // Class that makes sure every new player gets added to the exception list if they are not frozen and not already an exception...
-// TODO: Make sure that players who are frozen and then leave the server, when they rejoin, they are still frozen.
-// TODO: If everyone frozen is set to true, then when a player joins, they should be frozen as well.
-
+// TODO: Remove permission to break blocks while frozen.
 public class FreezeListener implements Listener {
 
     private final FreezeManager manager;

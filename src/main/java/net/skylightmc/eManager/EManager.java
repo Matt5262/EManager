@@ -1,5 +1,6 @@
 package net.skylightmc.eManager;
 
+import net.skylightmc.eManager.DeathEffects.listeners.DeathListener;
 import net.skylightmc.eManager.Freeze.commands.FreezeCommand;
 import net.skylightmc.eManager.Freeze.listeners.FreezeListener;
 import net.skylightmc.eManager.Freeze.managers.FreezeManager;
@@ -25,5 +26,8 @@ public final class EManager extends JavaPlugin {
         // Logger
         this.logManager = new LogManager(this);
         getServer().getPluginManager().registerEvents(new LogListener(logManager), this);
+
+        // DeathEffects
+        getServer().getPluginManager().registerEvents(new DeathListener(), this);
     }
 }
